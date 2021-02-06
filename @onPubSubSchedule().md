@@ -1,0 +1,18 @@
+Add the `@onPubSubSchedule()` decorator in a method to be executed according to the interval defined as a parameter in the decorator, following the cron patterns.
+
+The default time zone is **America/Los_Angeles**.
+Alternatively, you can enter a different time zone as follows: `@onPubSubSchedule({ interval: '* * * * *', timezone: 'America/Araguaina' })`.
+
+To better understand how to set the time using the cron pattern see an example on the website [https://crontab.guru](https://crontab.guru).
+
+```ts
+import { onPubSubSchedule } from 'firebase-triggers';
+import { EventContext } from 'firebase-functions';
+
+class TimerCtrl {
+    @onPubSubSchedule('0 5 * * *')
+    everyDayAtFiveAM(context: EventContext) {
+        console.log('Method executed every day at 5 AM');
+    }
+}
+```
