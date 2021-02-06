@@ -7,24 +7,6 @@ e.g. `import { onRequest } from 'firebase-triggers';`
 
 
 
-
-## @onFirebaseUserDelete()
-
-Add the `@onFirebaseUserDelete()` decorator to a method to be executed whenever a user is removed from Firebase Authentication.
-
-```ts
-import { onFirebaseUserDelete } from 'firebase-triggers';
-import { UserRecord } from 'firebase-functions/lib/providers/auth';
-
-class UserCtrl {
-    @onFirebaseUserDelete()
-    onDelete(user: UserRecord, context) {
-        console.log(`${user.displayName} left us`);
-    }
-}
-```
-
-
 ## @onFirestoreCreate()
 
 Add the `@onFirestoreCreate()` decorator to a method to be executed whenever a new document is **created** in Firestore, in the collection defined as a decorator parameter.
