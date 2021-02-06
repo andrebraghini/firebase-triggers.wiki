@@ -15,6 +15,18 @@
 
 2. [Usage](#usage)
 
+3. Decorators
+
+    - [@onFirebaseUserCreate()](https://github.com/andrebraghini/firebase-triggers/wiki/@onFirebaseUserCreate())
+    - [@onFirebaseUserDelete()](https://github.com/andrebraghini/firebase-triggers/wiki/@onFirebaseUserDelete())
+    - [@onFirestoreCreate()](https://github.com/andrebraghini/firebase-triggers/wiki/@onFirestoreCreate())
+    - [@onFirestoreDelete()](https://github.com/andrebraghini/firebase-triggers/wiki/@onFirestoreDelete())
+    - [@onFirestoreUpdate()](https://github.com/andrebraghini/firebase-triggers/wiki/@onFirestoreUpdate())
+    - [@onFirestoreWrite()](https://github.com/andrebraghini/firebase-triggers/wiki/@onFirestoreWrite())
+    - [@onPubSubPublish()](https://github.com/andrebraghini/firebase-triggers/wiki/@onPubSubPublish())
+    - [@onPubSubSchedule()](https://github.com/andrebraghini/firebase-triggers/wiki/@onPubSubSchedule())
+    - [@onRequest()](https://github.com/andrebraghini/firebase-triggers/wiki/@onRequest())
+
 
 ## Installation
 
